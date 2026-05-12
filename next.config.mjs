@@ -1,4 +1,15 @@
 /** @type {import('next').NextConfig} */
-const nextConfig = {};
+const nextConfig = {
+  images: {
+    remotePatterns: [
+      { protocol: 'https', hostname: 'images.unsplash.com' },
+      { protocol: 'https', hostname: 'source.unsplash.com' },
+      { protocol: 'https', hostname: 'api.perfectcorp.com' },
+    ],
+  },
+  experimental: {
+    serverComponentsExternalPackages: ['chromadb'],
+  },
+};
 
 export default nextConfig;
